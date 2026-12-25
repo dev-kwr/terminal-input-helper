@@ -1,0 +1,74 @@
+{
+  "name": "terminal-input-helper",
+  "publisher": "dev-kwr",
+  "displayName": "Terminal Input Helper",
+  "description": "Sidebar input for sending Japanese text and image paths to the VS Code terminal.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dev-kwr/terminal-input-helper.git"
+  },
+  "homepage": "https://dev-kwr.github.io/",
+  "bugs": {
+    "url": "https://github.com/dev-kwr/terminal-input-helper/issues"
+  },
+  "version": "1.2.3",
+  "icon": "icon.png",
+  "files": [
+    "out/**",
+    "package.json",
+    "README.md",
+    "LICENSE",
+    "icon.png",
+    "side-icon.svg"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "terminal",
+    "input",
+    "japanese",
+    "ime",
+    "sidebar",
+    "image"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "terminalInputHelperContainer",
+          "title": "Terminal Input Helper",
+          "icon": "side-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "terminalInputHelperContainer": [
+        {
+          "type": "webview",
+          "id": "terminalInputHelper.inputView",
+          "name": "Terminal Input Helper",
+          "icon": "side-icon.svg"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "test": "npm run compile && node test/send.test.cjs",
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "./package.sh"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.80.0",
+    "@types/node": "18.x",
+    "typescript": "^5.1.3"
+  }
+}

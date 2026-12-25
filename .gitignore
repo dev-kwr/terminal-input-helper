@@ -1,0 +1,6 @@
+.terminal-input-helper/
+dist/
+*.vsix
+node_modules/
+out/
+.DS_Store
