@@ -12,7 +12,7 @@
   "bugs": {
     "url": "https://github.com/dev-kwr/terminal-input-helper/issues"
   },
-  "version": "1.2.3",
+  "version": "1.2.4",
   "icon": "icon.png",
   "files": [
     "out/**",
