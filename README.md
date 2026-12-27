@@ -2,6 +2,8 @@
 
 Terminal Input Helper is a VS Code extension that adds a dedicated sidebar for sending text, snippets, images, and file paths to the integrated terminal.
 
+![Terminal Input Helper in the VS Code sidebar: history, an attached image, and the input box](sample-en.png)
+
 Terminal Input Helperは、VS Codeの統合ターミナルへテキストや定型文、画像パス、ファイルパスを送りやすくするためのサイドバー拡張です。
 
 単純な入力欄ではなく、AI CLIの起動、履歴の再利用、定型文の管理、画像添付、現在開いているファイルのパス送信までまとめて扱えます。
